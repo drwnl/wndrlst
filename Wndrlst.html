@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WNDRLST</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>WNDRLST</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#catalog">Catalog</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Carry Your Journey</h2>
+  <p>Premium Bags for Modern Lifestyle</p>
+</section>
+
+<section class="container" id="catalog"></section>
+
+<footer>
+  © 2026 WNDRLST. All Rights Reserved.
+</footer>
+
+<script>
+const products = [
+  {
+    name: "Escape",
+    price: 120000,
+    image: "1.jpg",
+    link: "https://vt.tokopedia.com/t/ZS9LqVJqjC6UL-Uj1iP/"
+  },
+  {
+    name: "Disorder",
+    price: 120000,
+    image: "2.jpg",
+    link: "https://vt.tokopedia.com/t/ZS9LqVNWHaMQ5-gMjWM/",
+  },
+  {
+    name: "Peace",
+    price: 120000,
+    image: "3.jpg",
+    link: "https://vt.tokopedia.com/t/ZS9LqV27P1eJe-FLt6S/",
+  },
+  {
+    name: "Negative Space",
+    price: 120000,
+    image: "4.jpg",
+    link: "https://vt.tokopedia.com/t/ZS9LqVkYqyMfd-zcxDz/",
+  },
+  {
+    name: "Escape",
+    price: 120000,
+    image: "5.jpg",
+    link: "https://vt.tokopedia.com/t/ZS9LqVJqjC6UL-Uj1iP/",
+  },
+  {
+    name: "Disorder",
+    price: 120000,
+    image: "6.jpg",
+    link: "https://vt.tokopedia.com/t/ZS9LqVNWHaMQ5-gMjWM/",
+  },
+  {
+    name: "Peace",
+    price: 120000,
+    image: "7.jpg",
+    link: "https://vt.tokopedia.com/t/ZS9LqV27P1eJe-FLt6S/",
+  },
+  {
+    name: "Negative Space",
+    price: 120000,
+    image: "8.jpg",
+    link: "https://vt.tokopedia.com/t/ZS9LqVkYqyMfd-zcxDz//",
+  }
+];
+  const catalog = document.getElementById("catalog");
+
+  const phoneNumber = "6281111170809";
+
+  products.forEach(product => {
+    const card = document.createElement("div");
+    card.classList.add("card");
+
+    card.innerHTML = `
+      <img src="${product.image}">
+      <div class="card-content">
+        <div class="card-title">${product.name}</div>
+        <div class="price">Rp ${product.price.toLocaleString("id-ID")}</div>
+       <a href="${product.link}" target="_blank">
+  <button class="btn">View Product</button>
+</a>
+      </div>
+    `;
+
+    catalog.appendChild(card);
+  });
+</script>
+
+</body>
+</html>
